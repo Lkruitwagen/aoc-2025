@@ -21,3 +21,14 @@ Let's gve them both a try on some [Advent of Code](https://adventofcode.com/) ch
 
 1. curl and sh: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 
+## Simple Run
+
+**Go**
+
+    cd aoc/<part>/go
+    go run .
+
+**Rust**
+
+    cd aoc/<part>/rs
+    cargo run .
